@@ -1,10 +1,7 @@
-# SnapRush — Сайт-портфолио
+# Сайт-портфолио (VertexData)
+Персональная веб-страница с информацией о себе, навыках и проектах.
 
-Учебный сайт-портфолио, опубликованный на бесплатном хостинге **GitHub Pages** (` https://wweew33.github.io/snaprush.github.io/`)[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
+![Скриншот Сайта](img/screenshot.png)
 
-## Состав проекта
-- `index.html` — основная страница сайта[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)
-- `style.css` — стили оформления и адаптивность[span_6](start_span)[span_6](end_span)
-
-## Описание
-Страница с кратким рассказом о себе, навыках и учебных проектах. В репозитории не хранятся пароли, ключи и личные данные[span_7](start_span)[span_7](end_span).
+**Технологии:** HTML5, CSS3, JavaScript  
+**Ссылка на сайт:** [https://wweew33.github.io/](https://wweew33.github.io/)
